@@ -1,79 +1,79 @@
 # SRM Full Stack Engineering Challenge
 
-A full-stack project built for processing hierarchical parent-child relationships and returning structured REST API payload. Includes a Node.js/Express backend algorithm solver and a React (Vite) frontend for nice visualizations.
+A full-stack web application built for processing hierarchical parent-child relationships and returning structured REST API responses.
 
-## Tech Stack
-- **Backend:** Node.js, Express, CORS
-- **Frontend:** React, Vite, Vanilla CSS (Glassmorphism design), Lucide-React for icons
-- **Deployment Ready:** Vercel (Frontend) and Render (Backend)
+This project was developed for the **SRM Full Stack Engineering Challenge** using:
 
-## Features
-- **Validation:** Strict `X->Y` validation logic.
-- **Tree and Graph construction:** Multi-parent resolution (first-wins), pure cyclic component identification.
-- **Cycle Detection & Depth Calculation.**
+- **Backend:** Node.js + Express.js  
+- **Frontend:** React.js + Vite  
+- **Hosting:** Render + Vercel  
 
-## Setup Instructions
+---
 
-### 1. Clone the repository
-```bash
-git clone <your-repo-url>
-cd <your-folder>
-```
-
-### 2. Backend Setup
-```bash
-cd backend
-npm install
-npm start
-```
-The backend server will run at `http://localhost:3000`.
-
-### 3. Frontend Setup
-Open a new terminal window:
-```bash
-cd frontend
-npm install
-npm run dev
-```
-The frontend will be available at `http://localhost:5173`. Make sure the backend serves at port 3000, or copy the `.env` variable for Vercel.
-
-## Deployment Instructions
-
-### Backend (Render)
-1. Fork / push this code to a public GitHub repository.
-2. Sign in to Render and create a new Web Service.
-3. Select your repository.
-4. Set the Root Directory to `backend`.
-5. Build command: `npm install`
-6. Start command: `npm start`
-7. Copy the external URL once deployed.
+## Live Project Links
 
 ### Frontend (Vercel)
-1. Log into Vercel and create a new project.
-2. Select your repository.
-3. The framework preset should auto-detect "Vite".
-4. Set the Root Directory to `frontend`.
-5. Under Environment Variables, add:
-   `VITE_API_URL` = `<your-backend-render-url>`
-6. Deploy. Vercel will handle the routing via the `vercel.json` provided.
+https://bajaj-srm-full-stack.vercel.app/
 
-## Preview
-> Start the application and test with:
-```
+### Backend API Base URL
+https://bajaj-srm-full-stack.onrender.com
+
+### API Endpoint
+POST https://bajaj-srm-full-stack.onrender.com/bfhl
+
+### GitHub Repository
+https://github.com/cruz724/Bajaj-SRM-Full-Stack
+
+---
+
+## Tech Stack
+
+### Backend
+- Node.js
+- Express.js
+- CORS
+
+### Frontend
+- React.js
+- Vite
+- CSS
+- Responsive UI
+
+### Deployment
+- Vercel (Frontend)
+- Render (Backend)
+
+---
+
+## Features
+
+### Backend
+- POST `/bfhl` REST API
+- Validates edge format (`X->Y`)
+- Detects invalid entries
+- Detects duplicate edges
+- Builds hierarchy trees
+- Handles multiple disconnected trees
+- Detects cycles
+- Calculates depth
+- Generates summary response
+
+### Frontend
+- Input edges line-by-line or comma-separated
+- Calls deployed backend API
+- Displays structured response in clean UI
+- Error handling
+- Responsive design
+
+---
+
+## Input Format
+
+Users can enter:
+
+### Line by Line
+
+```text
 A->B
 A->C
 B->D
-C->E
-E->F
-X->Y
-Y->Z
-Z->X
-P->Q
-Q->R
-G->H
-G->H
-G->I
-hello
-1->2
-A->
-```

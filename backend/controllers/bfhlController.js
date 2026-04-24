@@ -84,9 +84,9 @@ exports.processData = (req, res) => {
 
   // Format final response
   const response = {
-    user_id: "shubham_01012000", // Placeholder (using standard format)
-    email_id: "shubham@college.edu",
-    college_roll_number: "SH12345",
+    user_id: "shubhambhandari_01012000",
+    email_id: "sb1324@srmist.edu.in",
+    college_roll_number: "RA2311003012063",
     hierarchies: hierarchies,
     invalid_entries: invalidEntries,
     duplicate_edges: duplicateEdges,
